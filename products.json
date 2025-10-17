@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 60000,
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Mouse",
+    "price": 800,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Gaming Laptop",
+    "price": 70000,
+    "inStock": false
+  },
+  {
+    "id": 5,
+    "name": "Gaming Monitor",
+    "price": 25000,
+    "inStock": true
+  }
+]
